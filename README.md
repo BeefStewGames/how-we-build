@@ -16,7 +16,8 @@ This repo is a plain-language record of how we run the studio with a small team 
 - **Early September:** Stewart started our first Grok Bot team.
 - **October to late November:** we tried to move to a business account.
 - **End of November:** we gave up on that and started a new BSG team on standard terms. A Business license isn't available yet.
-- **December 6 to 8:** our Chief of Staff bot was set up, then the studio voice and production aide bots. On December 8 the original assistant handed its studio work to the new team, and all three bots joined our Discord server.
+- **December 6 to 8:** Sous, Maître d' and Squire were set up. On December 8 our original assistant handed its studio work to the new team, and all three bots joined our Discord server.
+- **Q1 2027 (planned):** new Game Directors.
 
 ## Who does what
 
@@ -50,7 +51,7 @@ flowchart TB
 
 - **Stewart** uses Grok Bot heavily, from studio formation and legal structuring to marketing outreach, player community development and community engagement. He drives all of it.
 - **Bill** has been our Game Director since day one. He works with the bot team directly through Discord and Teams, and Squire is his production aide. Bots carry the business side, so his hours go to builds.
-- **Bill's own AI tools:** Claude (his default for code), ChatGPT and Imagine, with a Grok Bot of his own planned. What they produce reaches the bot team through Discord and shared files.
+- **Bill's own AI tools:** Claude, ChatGPT and Imagine, with a Grok Bot of his own planned. What they produce reaches the bot team through Discord and shared files.
 
 **The bots** (each has one job)
 

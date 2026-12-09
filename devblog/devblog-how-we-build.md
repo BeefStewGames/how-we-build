@@ -1,6 +1,6 @@
 # How a two-person studio runs on Grok Bot
 
-*Devblog #2 · draft for Maître d' to publish*
+*Devblog #2 · December 9, 2026*
 
 We're two people: me and Bill.
 
@@ -16,22 +16,25 @@ The short version:
 
 - **June 2026:** Bill and I were already working together, before the studio had a name, and already using Grok, Claude and Perplexity.
 - **Mid-July:** we agreed, via Grok, to build a studio and a game. Our analog start.
+- **Early August:** we began scoping game concepts and studio ideas.
 - **Mid-August:** our formal start. We built the first version of the studio in Grok.
 - **August 28:** we formed our Grok team. Our digital line in the sand.
 - **Early September:** I started our first Grok Bot team.
 - **October to late November:** we tried to move to a business account. It didn't work out.
 - **End of November:** we started a new studio team on standard terms instead.
+- **December 6 to 8:** Sous, Maître d' and Squire set up; handoff December 8.
+- **Q1 2027 (planned):** new Game Directors.
 
 That last move is the one I wrote about last time: memory doesn't travel, so files do.
 
 ## Who does what
 
-![Org chart: Bill and Stewart above the bot team, with Bill working with the bots directly and his own AI tools (Claude, ChatGPT, Imagine) alongside](../images/bot-team.png)
+![Org chart: Bill and Stewart above the bot team, with Bill working with the bots directly and his own AI tools (Claude, ChatGPT and Imagine, with a Grok Bot planned) alongside](../images/bot-team.png)
 
 Two humans:
 
 - **Me (Stewart):** the business side, plus marketing outreach and player community. I use Grok Bot heavily.
-- **Bill:** Game Director since day one. He works with the bots directly in Discord and Teams. His own AI tools are Claude (his default for code), ChatGPT and Imagine.
+- **Bill:** Game Director since day one. He works with the bots directly in Discord and Teams. His own AI tools are Claude, ChatGPT and Imagine, with a Grok Bot of his own planned.
 
 Three bots, one job each:
 
