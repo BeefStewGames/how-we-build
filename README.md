@@ -91,6 +91,19 @@ The pattern we're proposing for each game:
 
 The games, bot seats and reporting lines are still to be decided.
 
+## Our studio map
+
+![Studio map: four phases from June 2026 to Q1 2027](images/studio-map.png)
+
+How the studio came to run on Grok Bot, in four phases:
+
+1. **Grok (June to August 2026).** Already using Grok, Claude and Perplexity. We agreed, via Grok, to build a studio and a game, built the first version of the studio in Grok, and formed our Grok team on August 28.
+2. **First Grok Bot team (from early September 2026).** An assistant bot ran dashboards, goals and communications, a studio bot handled design and marketing, and bots ran a daily playtest roundup in Discord. Every outside message was drafted for approval.
+3. **Our studio team (from the end of November 2026, today).** After an October to November try at a business account, we started a new team on standard terms. Sous, Maître d' and Squire were set up December 6 to 7, and the handoff to the new team happened on December 8.
+4. **More games (planned, from Q1 2027).** New Game Directors, hopefully two. Each game gets a Game Director and a game bot (proposed), on top of the shared studio layer and the same playbooks, templates and marketing layer.
+
+The full walkthrough is in Devblog #3 on [beefstew.games/devblog](https://beefstew.games/devblog/).
+
 ## From Bill
 
 > "Even as we learn how, try new things and build the system, we have built our first playable loop in a little more than 3 months. This would take a team and 6 months normally. I did it myself. This is truly a force multiplier."
