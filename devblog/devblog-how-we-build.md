@@ -90,3 +90,5 @@ Or that's the theory. We'll find out.
 The games stay quiet until they're ready.
 
 *Stewart, CEO, Beef Stew Games*
+
+Live at https://beefstew.games/devblog/how-we-build

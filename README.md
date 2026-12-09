@@ -1,5 +1,7 @@
 # How a two-person studio runs on Grok Bot
 
+Also on our devblog: [How a two-person studio runs on Grok Bot](https://beefstew.games/devblog/how-we-build) and [Our studio map](https://beefstew.games/devblog/studio-map).
+
 Beef Stew Games (BSG) is an independent game studio with two people: Stewart, our CEO, and Bill, our co-founder and Game Director. Our first game is in production in Unreal Engine. We aren't sharing details about it yet.
 
 This repo is a plain-language record of how we run the studio with a small team of Grok Bot bots, and where we want to take it. Our site is [beefstew.games](https://beefstew.games), and we post a short build log on X at [@BeefStewGames](https://x.com/BeefStewGames) every Friday.
@@ -102,7 +104,7 @@ How the studio came to run on Grok Bot, in four phases:
 3. **Our studio team (from the end of November 2026, today).** After an October to November try at a business account, we started a new team on standard terms. Sous, Maître d' and Squire were set up December 6 to 7, and the handoff to the new team happened on December 8.
 4. **More games (planned, from Q1 2027).** New Game Directors, hopefully two. Each game gets a Game Director and a game bot (proposed), on top of the shared studio layer and the same playbooks, templates and marketing layer.
 
-The full walkthrough is in Devblog #3 on [beefstew.games/devblog](https://beefstew.games/devblog/).
+The full walkthrough is in Devblog #3 on [beefstew.games/devblog](https://beefstew.games/devblog/studio-map).
 
 ## From Bill
 

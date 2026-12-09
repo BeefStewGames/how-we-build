@@ -92,3 +92,5 @@ Across all four phases, a few things never moved:
 - The full write-up and charts live in our public repo: [github.com/BeefStewGames/how-we-build](https://github.com/BeefStewGames/how-we-build).
 
 *Stewart, CEO, Beef Stew Games*
+
+Live at https://beefstew.games/devblog/studio-map
