@@ -31,12 +31,12 @@ That last move is the one I wrote about last time: memory doesn't travel, so fil
 
 ## Who does what
 
-![Org chart: Bill and Stewart above the bot team, with Bill working with the bots directly and his own AI tools (Claude, ChatGPT and Imagine, with a Grok Bot planned) alongside](../images/bot-team.png)
+![Org chart: Bill and Stewart above the bot team, with Bill working with the bots directly and his own AI tools (Claude, Grok and others he tries as they fit) alongside](../images/bot-team.png)
 
 Two humans:
 
 - **Me (Stewart):** the business side, plus marketing outreach and player community. I use Grok Bot heavily.
-- **Bill:** Game Director since day one. He leads the game: the engine and art direction, the design docs, and a daily build-and-review loop. He judges what fits. He works with the bots directly in Discord and Teams. His own AI tools include Claude and Grok, plus others he tries and drops as they fit, with a Grok Bot of his own planned.
+- **Bill:** Game Director since day one. He leads the game: the engine and art direction, the design docs, and a daily build-and-review loop. He judges what fits. He works with the bots directly in Discord and Teams. His own AI tools include Claude and Grok, plus others he tries and drops as they fit.
 
 Three bots, one job each:
 
