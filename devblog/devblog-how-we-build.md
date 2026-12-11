@@ -2,6 +2,8 @@
 
 *Devblog #2 · December 9, 2026*
 
+*Note, December 10, 2026: this post covers how we run the studio. Our games are led by Bill, our game director, who sets the direction and owns the quality.*
+
 We're two people: me and Bill.
 
 Our first game is in production.
@@ -34,7 +36,7 @@ That last move is the one I wrote about last time: memory doesn't travel, so fil
 Two humans:
 
 - **Me (Stewart):** the business side, plus marketing outreach and player community. I use Grok Bot heavily.
-- **Bill:** Game Director since day one. He works with the bots directly in Discord and Teams. His own AI tools are Claude, ChatGPT and Imagine, with a Grok Bot of his own planned.
+- **Bill:** Game Director since day one. He leads the game: the engine and art direction, the design docs, and a daily build-and-review loop. He judges what fits. He works with the bots directly in Discord and Teams. His own AI tools include Claude and Grok, plus others he tries and drops as they fit, with a Grok Bot of his own planned.
 
 Three bots, one job each:
 

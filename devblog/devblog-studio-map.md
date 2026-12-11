@@ -2,6 +2,8 @@
 
 *Devblog #3 · December 9, 2026*
 
+*Note, December 10, 2026: this post covers how we run the studio. Our games are led by Bill, our game director, who sets the direction and owns the quality.*
+
 Last time I showed who does what at Beef Stew Games.
 
 This time, the map: how we got here, in four phases.
@@ -66,7 +68,7 @@ We hope to add two new Game Directors, with the first onboarding targeted for Q1
 
 The pattern we're proposing for each game:
 
-- a human Game Director
+- a human Game Director who leads the game and owns its quality
 - a game bot that holds that game's voice, the way Squire does for our first game
 - the shared studio layer of Sous and Maître d' underneath
 - the same playbooks, templates and marketing and community layer from day one
