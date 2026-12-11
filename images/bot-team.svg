@@ -61,6 +61,8 @@
 <line x1="1100" y1="292" x2="1100" y2="518" stroke="#7a3e1c" stroke-width="2.5" marker-end="url(#a)"/>
 <rect x="1062.06" y="383" width="75.88" height="26" rx="6" fill="#ffffff"/>
 <text x="1100" y="400" text-anchor="middle" font-size="17" font-style="italic" fill="#7a3e1c">directs</text>
+<line x1="724" y1="215" x2="816" y2="215" stroke="#7a3e1c" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="770" y="200" text-anchor="middle" font-size="15" font-style="italic" fill="#7a3e1c">Playtesting</text>
 <line x1="1140" y1="215" x2="1238" y2="215" stroke="#c9a45c" stroke-width="2.5" marker-end="url(#g)"/>
 <text x="1189" y="200" text-anchor="middle" font-size="15" font-style="italic" fill="#7a3e1c">approves</text>
 <path d="M 185 482 L 185 620 L 376 620" fill="none" stroke="#a0704c" stroke-width="2.5" marker-end="url(#a)"/>
